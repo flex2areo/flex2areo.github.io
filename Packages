@@ -35,37 +35,20 @@ Name: WCTapToTop
 Sileodepiction: https://flex2areo.github.io/depiction/native/com.yourcompany.wctaptotop.json
 
 Package: com.apptools.lite.rootless
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm64
 Maintainer: aReo
-Installed-Size: 2528
+Installed-Size: 2652
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: rootless/com.apptools.lite.rootless_1.0.4_iphoneos-arm64.deb
-Size: 712362
-MD5sum: f7e440c5473c8b3b225c7c6bc096d161
-SHA1: 14d5c1e30445d652d4cb6cd26178943ff44aba1f
-SHA256: 0c5b8a7ab5f6be433453dde7798449101ac7f1a71f9ee11f8e413fc1633f9c53
+Filename: rootless/com.apptools.lite.rootless_1.0.5_iphoneos-arm64.deb
+Size: 753792
+MD5sum: bfe4c198549505acc055b0d3064f9a74
+SHA1: 385d48676ba394bf132328bf0d501596326749a6
+SHA256: 42baa618dfeb2a754a050fa1ee7ab30e545a67debfa817869ee16b9f827924dc
 Section: Tweaks
 Description: AppTools Lite for iOS15-17 Rootless
 Author: aReo
 Name: AppTools_Lite
-
-Package: com.flex2areo.appprotect
-Version: 2.4.9
-Architecture: iphoneos-arm64
-Maintainer: aReo
-Installed-Size: 2792
-Depends: mobilesubstrate,preferenceloader
-Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
-Filename: rootless/com.flex2areo.appprotect_2.4.9_iphoneos-arm64.deb
-Size: 746640
-MD5sum: 8b063184c38cdb16acbba96dd97f7ec2
-SHA1: 0ac1e47a9a82be33c63c291820350a432fdf4a41
-SHA256: c1c413e286bea621f6fa51122aa6e0f010bf1ea671950fec640723e49f86f299
-Section: Tweaks
-Description: App 隐私保护
-Author: aReo
-Name: AppProtect(Rootless)
 
 Package: com.flex2areo.appprotect
 Version: 2.5.0
@@ -101,38 +84,6 @@ Author: aReo
 Name: AppTools15-16(Rootless)
 
 Package: com.flex2areo.apptools15rootless
-Version: 2.9.6
-Architecture: iphoneos-arm64
-Maintainer: aReo
-Installed-Size: 5672
-Depends: mobilesubstrate
-Filename: rootless/com.flex2areo.apptools15rootless_2.9.6_iphoneos-arm64.deb
-Size: 2421440
-MD5sum: 2d30d05010bc6fe6f10c712a2902c87c
-SHA1: 4769d92f9c175e12e768ae624f2a584c24dc8927
-SHA256: b59dc9cf805833abfe8e3f1f141abedbd83045ff6bb5ef9492e637704de97f20
-Section: Tweaks
-Description: AppTools for iOS15-17 Rootless
-Author: aReo
-Name: AppTools15-17(Rootless)
-
-Package: com.flex2areo.apptools15rootless
-Version: 2.9.7
-Architecture: iphoneos-arm64
-Maintainer: aReo
-Installed-Size: 5744
-Depends: mobilesubstrate
-Filename: rootless/com.flex2areo.apptools15rootless_2.9.7_iphoneos-arm64.deb
-Size: 2470786
-MD5sum: 750917cc330edb1465194c7c30b08895
-SHA1: ffa00ca6c17e0b6f4797c859491d232fc8114f6f
-SHA256: a5029df36ec4a2207713fe4e385797217bd7e714717849e4d55e71dd067b9c28
-Section: Tweaks
-Description: AppTools for iOS15-17 Rootless
-Author: aReo
-Name: AppTools15-17(Rootless)
-
-Package: com.flex2areo.apptools15rootless
 Version: 2.9.8
 Architecture: iphoneos-arm64
 Maintainer: aReo
@@ -163,23 +114,6 @@ Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: KK
 Name: TapToTop(Rootless)
-
-Package: com.flex2areo.appprotect
-Version: 2.4.9
-Architecture: iphoneos-arm64e
-Maintainer: aReo
-Installed-Size: 2648
-Depends: mobilesubstrate,preferenceloader
-Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
-Filename: roothide/com.flex2areo.appprotect_2.4.9_iphoneos-arm64e.deb
-Size: 708586
-MD5sum: cafcc159f9b40788ea3eb92441c303f4
-SHA1: 4625dec7ebde7c9d0e7bd63633494b90c597dd81
-SHA256: faa9da4183e0a86842a8ca527756bc56ccb7507b5dd936a21d04078bd5b9ce97
-Section: Tweaks
-Description: App 隐私保护
-Author: aReo
-Name: AppProtect(Roothide)
 
 Package: com.flex2areo.appprotect
 Version: 2.5.0
@@ -213,38 +147,6 @@ Section: Tweaks
 Description: AppTools for iOS15-16 Roothide
 Author: aReo
 Name: AppTools15-16(Roothide)
-
-Package: com.flex2areo.apptools15roothide
-Version: 2.9.6
-Architecture: iphoneos-arm64e
-Maintainer: aReo
-Installed-Size: 5576
-Depends: mobilesubstrate
-Filename: roothide/com.flex2areo.apptools15roothide_2.9.6_iphoneos-arm64e.deb
-Size: 2419786
-MD5sum: ccffc1b466b3d2c9662ece3f935685c4
-SHA1: ca5a3f442f7c7d5ff6f35a37caa8fdc5c54af7a4
-SHA256: 965c4a5fde5c549ff51323b9893efe8882b898e2913951f5282784ef7d5220f0
-Section: Tweaks
-Description: AppTools for iOS15-17 Roothide
-Author: aReo
-Name: AppTools15-17(Roothide)
-
-Package: com.flex2areo.apptools15roothide
-Version: 2.9.7
-Architecture: iphoneos-arm64e
-Maintainer: aReo
-Installed-Size: 5664
-Depends: mobilesubstrate
-Filename: roothide/com.flex2areo.apptools15roothide_2.9.7_iphoneos-arm64e.deb
-Size: 2465094
-MD5sum: fa92d8bd81f1c69d768eae219879bb99
-SHA1: 24d52d375a3aa2b871e01300d1aef9645dbb8b81
-SHA256: a92d5f8b5cec549d7babd716fb74ca473072654a6e6fa2881c9276dffc3940eb
-Section: Tweaks
-Description: AppTools for iOS15-17 Roothide
-Author: aReo
-Name: AppTools15-17(Roothide)
 
 Package: com.flex2areo.apptools15roothide
 Version: 2.9.8
