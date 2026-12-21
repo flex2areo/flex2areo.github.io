@@ -1,41 +1,41 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Sun, 20 Dec 2026 08:56:05 +0000
+Date: Mon, 21 Dec 2026 10:12:54 +0000
 Description: A repo just for fun..
 Label: aReo
 Origin: aReo
 Suite: stable
 Version: 1.0
 MD5Sum:
- 1649c145d962fc149ca7db3529ca80e6             5452 Packages
- ac2d8b3a498b30505bfb68c9d8aec95f             1966 Packages.bz2
- 8c63c93b644e0bb8b8161bd7d8379a7d             1842 Packages.gz
- 5e82ba8c0830690106dc5761148bdca5             1706 Packages.lzma
- a2acf2ce7ddf8ccf835a90e6a7774730             1752 Packages.xz
- 6d50c4a4a72437a6088e10a9695f7dd6             1826 Packages.zst
- faf36b84762953a9018125590b9dae6c              215 Release
+ 95c5aba7e6cc9e0085ae30f9deb6b57e             5452 Packages
+ c837918099b0315a8b18410dacb43863             1971 Packages.bz2
+ dd5d540199c9298873829286945953c2             1847 Packages.gz
+ 8da5acb24e31512454bbdc5675774397             1709 Packages.lzma
+ 53dd931614362ba3467436045aeb0574             1756 Packages.xz
+ f87de961ec52873038b3d3745a6dddaf             1834 Packages.zst
+ 2fa7802227bdb5146be2209e2085ca26              215 Release
 SHA1:
- 2227b0a3ef6d47548d05d37111a77c0d5facfc0c             5452 Packages
- 90cc767c28a8f278ee2ab43ce6c06e24cf740fbf             1966 Packages.bz2
- 7e2525f37ed71ac86199db5a88cc6e190c716e36             1842 Packages.gz
- 843c9f9c71665281350763b2c20f235b57cae0db             1706 Packages.lzma
- 95d32fc2bd5a13986013211c29434c087b732945             1752 Packages.xz
- f922dc5d8f4b86fcbd4cba7e7179c5bfa61aa759             1826 Packages.zst
- 3ccf4387302f3917a7d5dbadb16399ca4f78f3e6              215 Release
+ 88a741e745c9dd17e48965ef93eef49fdd20f029             5452 Packages
+ 345a0459fe36dfbf0e8d7183f8710d88f95b06e7             1971 Packages.bz2
+ d863968a63ea7d1c7bd1222330f650750cd41e63             1847 Packages.gz
+ 1222463112765425cfd1799bbd1f669fd245b431             1709 Packages.lzma
+ ff9774976addef1819b42621b1876600ce76a59d             1756 Packages.xz
+ b6a9c8dd62b0a0cec649d5ca5027c5a9ccfdef3c             1834 Packages.zst
+ cf044c7f4ad1fc64163585f2a1ce426dda975dfe              215 Release
 SHA256:
- 71261da25d2ab192eb4c98ad375874709095e6f46aa335075ab4b08bfe61c0fc             5452 Packages
- 52739e20610648f695494c9d6b5ce7fe8e25254dc30d9af4a28615fa8a10b19b             1966 Packages.bz2
- 78e8954b68b40e06fa7faad7120d03c8c359726f322754460fd16e9b614f07a1             1842 Packages.gz
- a2b88caa1d78cf69ff5b7ff3fa5381a2fad5d076317807429b038086f83f2671             1706 Packages.lzma
- 8bd33699caddd99ac01b2bf18b318f7ff6c7f8f68d800188e09d034abab21367             1752 Packages.xz
- 5c70a7be665c48e914abba60e0e04287fefe743f04daeab68d13022b5b256cd2             1826 Packages.zst
- c6587d236faaae328f82a28344db1d95cfc3b4c8fbdf15488185670394e9226b              215 Release
+ 2ecd0d98307e69b654a95cc71ac0b76beb0284a45647a2a13f3ef28fd1c2866f             5452 Packages
+ 3c359e7f94373dbb362f3f715c220768586fdb4be64bd19724131612f1a0d0f6             1971 Packages.bz2
+ c4679f89a6471a898bf160531210419cdf8be3345d9c9c3f4298af0a7198c5c5             1847 Packages.gz
+ f7799a9a6f278784b7d85980c05db23ae97682d969880b5fb67016438acfa04b             1709 Packages.lzma
+ b83c4ed0234de47ac04af75c65a8334a43531b709290bdd6b31e9a9ac7573c81             1756 Packages.xz
+ bfacb6d9d2a18d18c843f7121aac237d514d68b282e4448ce4983f5e7ceee6df             1834 Packages.zst
+ 8dcdccd8a2370197abb2ee1d3fdb661f88e32e50e4147f93ac484e2f7af9918e              215 Release
 SHA512:
- d85512db3096561ec9eeac656df6072a9c44415c4aaad2a65069919e8c802dc553642ebd72850d44ca90243c000e8ebac53e23f1864750cdae19cced67bd441b             5452 Packages
- b921bfb2579331c923bd8276d79d52668528b1de0c67850c277fc5376c77aad4ffc430de4241153c637f193312bb564d2fca09d0135dd26e27eec7d5811eb2ed             1966 Packages.bz2
- 2f72bbc8972be1353690f4c788e35d71df31179b8c51d1fdc97a7e7830c2d9f8448fe760c0abdcceb48ca364fbf7c883d67e659b1f0b4cdeadb6ac11ecec05f9             1842 Packages.gz
- 559b3e74ea970b8ae779086f98bb23c51b3fe8a345cdf815523d1a93fb42f3f19f4ec543eddee59cbb805804cd1b86b9b600bc32e1056e549bb20ed03ce706b0             1706 Packages.lzma
- 73a1b34ad9c4591bb7ea2938d6b6655fcee24d161e149602deff4cca2723d693e74691a660fbe1931653067ccf2e96ca9a98fa6055c4eae41e40b82823acacc2             1752 Packages.xz
- 2f0087b67dece8b19d5680355a6a61e1a514bdc7819bf015c9bd4f95d0eed1e8a88f339e680cba2064d06319dfff771fbd5bd3b1622cb7e39f872dc362472e60             1826 Packages.zst
- ae1e0b4476e82eb03ff6f2622f86ae456f3377c990290f4b102756ae12aaf1ba1a90185f699a1e059ad038e5dc936c10f04567416db6fb25ee4f66309620670e              215 Release
+ 331e8f4adb17135dc7c2f844ef6ffec707de0d4d085ce1c508a8fb3543d09147ac79ac03bfa59565f6c3a00878e5ab1117e2d00961efa910a15f14ae32ebe529             5452 Packages
+ f2520f2f73d3b3d4a632cc39fae44326dbc828b51917ad6aeea82e037cb844900ddb8964e9735df5da255e05efb13cc7ed7a5eb910afe8603b968aef1770dde9             1971 Packages.bz2
+ 8cc4a944c9d01274bb8df8a1dd04c1ac26878aefb8be6c31388befbba5d9bef577e1db3e28c73139e141aff5c3bcabc7dcd92ff528b94c69f61f775525488d2b             1847 Packages.gz
+ cffbfd7ce45a70be2d1d394c2d951c6bb8a0b9acd51b5d2bf33f3601b4c62d4f1c519b1a67091eae0ce15ed28d0f6708735c238cf59076062ea29af98561d052             1709 Packages.lzma
+ 5302ebf5ee99cb4206f09f86f218ad7f6bb7cbb9be564e25feac9cd872261ea94f836426af4c3a8d62d8537e437300506db93130744f3c11c6885771ea74b24e             1756 Packages.xz
+ 6fabb9d7d887d8e8b3813ef43dd2f6e7b55ed051150af46754b7baf7e46c513d8c682a36fc2a33b4fc94d5aa6abec10fc3cfdc4dc76624654fa183bbc3a05d0b             1834 Packages.zst
+ f32d905265cb300c762fe293ed3c7112e02f17890aa05afda57b3d85d6402bee8e3b598a32422cbb354865a5eb543686e5554af86f7b9caf32fafc2624dfa287              215 Release
