@@ -84,32 +84,16 @@ Author: aReo
 Name: AppTools15-16(Rootless)
 
 Package: com.flex2areo.apptools15rootless
-Version: 3.0.4
-Architecture: iphoneos-arm64
-Maintainer: aReo
-Installed-Size: 6296
-Depends: mobilesubstrate
-Filename: rootless/com.flex2areo.apptools15rootless_3.0.4_iphoneos-arm64.deb
-Size: 2643574
-MD5sum: a4910ece81d5e4c39d38058f94fac97f
-SHA1: 46fcff0b2a22d8634cfaabebe21bb2c5b7e8a66e
-SHA256: c8fab9221727fefb6732ac9f091e3c1115a3c8afe6d6da29cfa09eba96ca1ba0
-Section: Tweaks
-Description: AppTools for iOS15-17 Rootless
-Author: aReo
-Name: AppTools15-17(Rootless)
-
-Package: com.flex2areo.apptools15rootless
-Version: 3.0.5
+Version: 3.0.6
 Architecture: iphoneos-arm64
 Maintainer: aReo
 Installed-Size: 6328
 Depends: mobilesubstrate
-Filename: rootless/com.flex2areo.apptools15rootless_3.0.5_iphoneos-arm64.deb
-Size: 2641234
-MD5sum: aaf9cb2b6b7c68783b5a76cf6c71c565
-SHA1: 5ccd9ecff391a6eb19bbeb5af30ca6465d6eb51b
-SHA256: 3812b5d94bcdb98e19d5b9898f78f372ee2fc123cc7f14036446970ca8d68fd4
+Filename: rootless/com.flex2areo.apptools15rootless_3.0.6_iphoneos-arm64.deb
+Size: 2653098
+MD5sum: 1b3217d045729ed02cd73ac88ef46e44
+SHA1: 6fb7b5f4c0cd4dc4255cea9d370e3f6ca8734c06
+SHA256: 0d3d85a6d5ded45a62e9384974ca878f56bd501f09f3c74ff9a4810902c68543
 Section: Tweaks
 Description: AppTools for iOS15-17 Rootless
 Author: aReo
@@ -130,6 +114,21 @@ Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: KK
 Name: TapToTop(Rootless)
+
+Package: local.filza-urlscheme
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Local Build <local@localhost>
+Depends: firmware (>= 15.0), uikittools | uicache
+Filename: rootless/FilzaURLScheme_1.0.0_rootless_iphoneos-arm64.deb
+Size: 7930
+MD5sum: 9f393043b5af5efa95b29e561bc43f95
+SHA1: 2382f49684e76ca4d59917dee26ef7560388d796
+SHA256: 1a4d5d076fa2749bf9a7e5265fabb7979645c1204e3b70804694ede025627438
+Section: Utilities
+Description: Register filza:// for the installed Filza File Manager.
+ Requires Filza in the standard Applications directory.
+Name: Filza URL Scheme
 
 Package: com.flex2areo.appprotect
 Version: 2.5.1
@@ -165,32 +164,16 @@ Author: aReo
 Name: AppTools15-16(Roothide)
 
 Package: com.flex2areo.apptools15roothide
-Version: 3.0.4
+Version: 3.0.6
 Architecture: iphoneos-arm64e
 Maintainer: aReo
-Installed-Size: 6216
+Installed-Size: 6200
 Depends: mobilesubstrate
-Filename: roothide/com.flex2areo.apptools15roothide_3.0.4_iphoneos-arm64e.deb
-Size: 2629510
-MD5sum: 2e7f10c0a9e0df24a67bfdf5b28f537c
-SHA1: 7a4931d8d94f547488cc80c5b3a85b36bb9f41c6
-SHA256: 60897d0a889e516bc4ae5714a8c2d8cb4d8bd660ebfc672c7e9842a7e2850972
-Section: Tweaks
-Description: AppTools for iOS15-17 Roothide
-Author: aReo
-Name: AppTools15-17(Roothide)
-
-Package: com.flex2areo.apptools15roothide
-Version: 3.0.5
-Architecture: iphoneos-arm64e
-Maintainer: aReo
-Installed-Size: 6216
-Depends: mobilesubstrate
-Filename: roothide/com.flex2areo.apptools15roothide_3.0.5_iphoneos-arm64e.deb
-Size: 2634244
-MD5sum: f2426f61ac984cce8c46001b3c86db8a
-SHA1: 1b7379b8e34842d94408feabd273dc7894e8fb42
-SHA256: fd2b7ec5df684f5283d7aaacb8bf11cfa9c917c8e0098f0ab57d19c08b10e90d
+Filename: roothide/com.flex2areo.apptools15roothide_3.0.6_iphoneos-arm64e.deb
+Size: 2632576
+MD5sum: 6845a4a05abaf6916633c331b41e262b
+SHA1: 2f04c141e94bd2248c90688dba3280b3ea0782e0
+SHA256: d3df8cf5ca595dfee300712716db558fea9081fc49b04fdd8e484c4bf05b3d14
 Section: Tweaks
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
