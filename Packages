@@ -67,6 +67,23 @@ Description: App 隐私保护
 Author: aReo
 Name: AppProtect(Rootless)
 
+Package: com.flex2areo.appprotect
+Version: 2.5.2
+Architecture: iphoneos-arm64
+Maintainer: aReo
+Installed-Size: 2844
+Depends: mobilesubstrate,preferenceloader
+Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
+Filename: rootless/com.flex2areo.appprotect_2.5.2_iphoneos-arm64.deb
+Size: 760298
+MD5sum: a397eef5e460fdcd39d0ee9d1f1494a2
+SHA1: 48f1012f2dfd5f05d32035cb748c4d630c4ef761
+SHA256: 5b3e878c090e6d645de2132abcd4c5bc92f8243a33c1603a4deecfb61933146c
+Section: Tweaks
+Description: App 隐私保护
+Author: aReo
+Name: AppProtect(Rootless)
+
 Package: com.flex2areo.apptools15rootless
 Version: 1.4.5
 Architecture: iphoneos-arm64
@@ -142,6 +159,23 @@ Size: 719144
 MD5sum: 4c09cd4d48589f8be00c7a4ad2cdcdbc
 SHA1: 3d50d0b2b7a0c33cad543d172f05a79d31e123b7
 SHA256: 666715e444b940fade29af4c081cb671aa8de24828e74225f0a2169049d03120
+Section: Tweaks
+Description: App 隐私保护
+Author: aReo
+Name: AppProtect(Roothide)
+
+Package: com.flex2areo.appprotect
+Version: 2.5.2
+Architecture: iphoneos-arm64e
+Maintainer: aReo
+Installed-Size: 2680
+Depends: mobilesubstrate,preferenceloader
+Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
+Filename: roothide/com.flex2areo.appprotect_2.5.2_iphoneos-arm64e.deb
+Size: 718540
+MD5sum: 84069d052b5d99c3f0dc449178c5b282
+SHA1: 6af4d550b2ac6c239f403ee3d441495fbb1e71dc
+SHA256: 95825feaf11365a890130321a7c251e8eecdb3e5a6b0306ece86dd40516a2c16
 Section: Tweaks
 Description: App 隐私保护
 Author: aReo
