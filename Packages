@@ -101,16 +101,16 @@ Author: aReo
 Name: AppTools15-16(Rootless)
 
 Package: com.flex2areo.apptools15rootless
-Version: 3.0.7
+Version: 3.0.8
 Architecture: iphoneos-arm64
 Maintainer: aReo
-Installed-Size: 6360
+Installed-Size: 6376
 Depends: mobilesubstrate
-Filename: rootless/com.flex2areo.apptools15rootless_3.0.7_iphoneos-arm64.deb
-Size: 2649776
-MD5sum: 301fc70de7f291bef0aaf9627f1257f6
-SHA1: c41d838821229211a137259f68524c4bd8c6f772
-SHA256: c6cd54a8e5d570f2be5cb807f7fb310b43bda47d145231e1f87b86f88207857d
+Filename: rootless/com.flex2areo.apptools15rootless_3.0.8_iphoneos-arm64.deb
+Size: 2664908
+MD5sum: 09ca804e2bb0d6bb6d9237bcb17a2637
+SHA1: b4af8c18e38f4cc0e79cf1c9c4aea7e39b19fcf6
+SHA256: dc646b640caedb3da39e4b14b0d737abb074cf8b7d5345fd7a5478109b6d3923
 Section: Tweaks
 Description: AppTools for iOS15-17 Rootless
 Author: aReo
@@ -198,16 +198,16 @@ Author: aReo
 Name: AppTools15-16(Roothide)
 
 Package: com.flex2areo.apptools15roothide
-Version: 3.0.7
+Version: 3.0.8
 Architecture: iphoneos-arm64e
 Maintainer: aReo
-Installed-Size: 6200
+Installed-Size: 6264
 Depends: mobilesubstrate
-Filename: roothide/com.flex2areo.apptools15roothide_3.0.7_iphoneos-arm64e.deb
-Size: 2632028
-MD5sum: 64b920796a5f24759fa4b5c9093a55b3
-SHA1: 369a5f116343d942a4de08cd4fec433429c7a8cb
-SHA256: ab5a78aa49ecb46e6a5ddde56901b012cdb1cf50a8de8284e9f0eaf0414adb05
+Filename: roothide/com.flex2areo.apptools15roothide_3.0.8_iphoneos-arm64e.deb
+Size: 2650960
+MD5sum: c6aa933f176977258dbb9e46e72dd03c
+SHA1: abe282d09330814eca340ea13cde3c29b409241e
+SHA256: 21b1ebc489257dae6c0fa6bbd920684d382f8d352086353f3075e365a2299a00
 Section: Tweaks
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
