@@ -1,3 +1,19 @@
+Package: com.flex2areo.appprotect
+Version: 1.9.0
+Architecture: iphoneos-arm
+Maintainer: aReo
+Installed-Size: 2028
+Depends: mobilesubstrate,preferenceloader
+Filename: root/com.flex2areo.appprotect_1.9.0_iphoneos-arm.deb
+Size: 563458
+MD5sum: 07b1247dfad6adc6a911306e5eed323f
+SHA1: 39142e9861c8459d2df5336e85305dd85cd7fc0e
+SHA256: 93ad267fab92199085a2ffdeba773717262a238b30d9b34020efb0b8c5bce0d8
+Section: Tweaks
+Description: App 隐私保护
+Author: aReo
+Name: AppProtect
+
 Package: com.flex2areo.apptools14
 Version: 2.1.5
 Architecture: iphoneos-arm
@@ -99,6 +115,22 @@ Description: AppTools for iOS15-17 Rootless
 Author: aReo
 Name: AppTools15-17(Rootless)
 
+Package: com.flex2areo.apptools15rootless
+Version: 3.1.2
+Architecture: iphoneos-arm64
+Maintainer: aReo
+Installed-Size: 7508
+Depends: mobilesubstrate
+Filename: rootless/com.flex2areo.apptools15rootless_3.1.2_iphoneos-arm64.deb
+Size: 3061460
+MD5sum: ba168d7ad5472e83fa12c8ba56f84492
+SHA1: 8d51c867bfa62fe00f4af8c8556e3fb8e508d488
+SHA256: 8b4971b6d9389f73062ad91ffccb70e6c80a88da321f9ed5028c40cde134d4de
+Section: Tweaks
+Description: AppTools for iOS15-17 Rootless
+Author: aReo
+Name: AppTools15-17(Rootless)
+
 Package: com.flex2areo.taptotop.rootless
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -174,6 +206,22 @@ Size: 2640796
 MD5sum: 0b948c07c37b7952613fdd93c94085ef
 SHA1: 4e9ed0673d7a0fc6a742bf1f8adb99063dcbd54e
 SHA256: ac61d26e94f35ab18d4251ace9e87d96b5014047afa4bdee14330ccec208ac36
+Section: Tweaks
+Description: AppTools for iOS15-17 Roothide
+Author: aReo
+Name: AppTools15-17(Roothide)
+
+Package: com.flex2areo.apptools15roothide
+Version: 3.1.2
+Architecture: iphoneos-arm64e
+Maintainer: aReo
+Installed-Size: 7348
+Depends: mobilesubstrate
+Filename: roothide/com.flex2areo.apptools15roothide_3.1.2_iphoneos-arm64e.deb
+Size: 3041064
+MD5sum: bc0de7b6af4b4bf00f087630ca60279b
+SHA1: 80377cb44b35ec32702027c02268c45f92a35168
+SHA256: d85a198a4dd9e204abce5c6dbbffbc49f3fc30a77f11b0e4e4383e5c476fd9d5
 Section: Tweaks
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
